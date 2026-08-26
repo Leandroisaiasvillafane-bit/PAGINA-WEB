@@ -1,0 +1,106 @@
+/* Fondo */
+body {
+    background-image: url(Imj-Inscripción/fondo2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Logo Club Deportivo San Fernando */
+
+:root {
+  --color-primario: #0d6efd;
+  --color-exito: #198754;
+  --color-oscuro: #1a1a1a;
+  --transicion-suave: all 0.3s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #212529;
+  background-color: #f4f6f8;
+}
+
+/* Navegación */
+.navbar-brand img {
+  transition: var(--transicion-suave);
+  object-fit: contain;
+}
+
+.navbar-brand:hover img {
+  transform: scale(1.08);
+}
+
+.navbar-brand span {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Formulario de Inscripción*/
+main h2 {
+  font-weight: 700;
+  color: var(--color-oscuro);
+}
+
+form.card {
+  border: none;
+  border-radius: 12px;
+}
+
+form h4 {
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.form-control,
+.form-select {
+  transition: var(--transicion-suave);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* Botón de inscripción */
+.btn-success {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: var(--transicion-suave);
+}
+
+.btn-success:hover {
+  background-color: #157347;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(25, 135, 84, 0.25);
+}
+
+/* Pie de página */
+footer h5 {
+  font-weight: 600;
+}
+
+footer p {
+  margin-bottom: 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  form.card {
+    padding: 1.5rem !important;
+  }
+}
